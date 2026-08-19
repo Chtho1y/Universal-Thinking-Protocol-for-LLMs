@@ -1,3 +1,5 @@
+
+
 # Universal-Thinking-Protocol-for-LLMs
 
 
@@ -252,7 +254,7 @@ The model must follow this protocol in all languages.
 ```
 
 
-## 测试样例 \ Deepseek AI
+## 测试样例 - Deepseek AI
 
   **问：黑人约占美国总人口的17%但为什么犯罪率占总人口超过50%？**
 
